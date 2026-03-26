@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic[email]
+python-jose
+bcrypt
+python-multipart
+pdfminer.six
+python-docx
+openai
+python-dotenv
+aiofiles
+email-validator
